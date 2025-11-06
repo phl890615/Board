@@ -1,0 +1,11 @@
+Board.Web
+TestResults
+bin
+obj
+TxtFile
+ReportTxtFile
+ExceptionFile
+packages
+.vs
+*.dbmdl
+*.jfm
